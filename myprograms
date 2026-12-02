@@ -1,0 +1,18 @@
+# Frequently Installed Programs
+
+tree ncdu nodejs npm poppler-utils
+
+gh
+    https://github.com/cli/cli/blob/trunk/docs/install_linux.md#debian
+
+codex
+    curl -fsSL https://chatgpt.com/codex/install.sh | sh
+
+bubblewrap apparmor-profiles apparmor-utils
+    https://learn.chatgpt.com/docs/sandboxing?surface=cli#cli-prerequisites
+
+tailscale
+    curl -fsSL https://tailscale.com/install.sh | sh
+
+miniconda
+    https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install.md

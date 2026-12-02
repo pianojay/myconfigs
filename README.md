@@ -1,7 +1,22 @@
-this is a file to store useful configurations and to put it into my git repo.
+# Personal configurations
 
-lnsh is a sh scipt to unload files from one directory to another,
+## Install Vim
 
-as a symbolic link file. This comes in handy to manage config files with git,
+Requires Bash, Git, Vim with native package support, and network access to clone
+missing plugins. Run as your own user:
 
-while letting other programms to access those files without no problem.
+```bash
+./install-vim.sh
+```
+
+Copies the repository's `.vimrc` to `~/.vimrc` if the source file exists, without
+changing its contents. If `~/.vimrc` already exists, the script halts before
+installing anything. To overwrite it:
+
+```bash
+./install-vim.sh --force-vimrc
+```
+
+Clones the plugins listed in `vim-plugins.txt` into
+`~/.vim/pack/myconfigs/opt/`. Existing plugin directories are skipped.
+The list contains NERDTree, Fugitive, vim-scrollstatus, and vim-code-dark.

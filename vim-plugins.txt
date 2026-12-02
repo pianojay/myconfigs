@@ -1,0 +1,5 @@
+# Directory name and upstream repository.
+nerdtree https://github.com/preservim/nerdtree.git
+fugitive https://github.com/tpope/vim-fugitive.git
+vim-scrollstatus https://github.com/ojroques/vim-scrollstatus.git
+vim-code-dark https://github.com/tomasiser/vim-code-dark.git
