@@ -1,19 +1,5 @@
 # Personal configurations
 
-## Git setup order
-
-On a new machine, copy `.gitconfig` to your home directory **before** setting up
-GitHub CLI authentication:
-
-```bash
-cp .gitconfig ~/.gitconfig
-gh auth login
-gh auth setup-git
-```
-
-This installs your commit identity and preferences first, then adds GitHub CLI's
-credential settings. Copying `.gitconfig` afterward would overwrite those settings.
-
 ## Install Vim
 
 Requires Bash, Git, Vim with native package support, and network access to clone
