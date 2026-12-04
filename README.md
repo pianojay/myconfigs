@@ -1,5 +1,9 @@
 # Personal configurations
 
+My selected programs, personal configurations, and small setup scripts for
+recreating my working environment on a new machine. Installation references and
+manual steps are kept alongside the files they apply to.
+
 ## Install Vim
 
 Requires Bash, Git, Vim with native package support, and network access to clone
