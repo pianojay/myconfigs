@@ -1,6 +1,6 @@
 # Frequently Installed Programs
 
-tree ncdu nodejs npm poppler-utils
+git tree ncdu nodejs npm poppler-utils smartmontools
 
 gh
     https://github.com/cli/cli/blob/trunk/docs/install_linux.md#debian
