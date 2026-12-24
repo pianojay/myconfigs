@@ -1,6 +1,6 @@
 # Frequently Installed Programs
 
-git tree ncdu nodejs npm poppler-utils smartmontools
+git curl vim tree tmux ncdu smartmontools nodejs npm poppler-utils
 
 gh
     https://github.com/cli/cli/blob/trunk/docs/install_linux.md#debian
@@ -16,3 +16,38 @@ tailscale
 
 miniconda
     https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install.md
+
+nix
+    https://nixos.org/download/
+
+---
+
+brave
+    curl -fsS https://dl.brave.com/install.sh | sh
+
+Dash to Panel
+    gnome-browser-connector
+    https://extensions.gnome.org/extension/1160/dash-to-panel/
+
+Gnome Tweaks
+    gnome-tweaks 
+
+LG Gram Manager
+    debhelper
+    https://github.com/pianojay/lg-gram-manager/releases/tag/v1.1.2-1%2Bprofiles1
+
+bt-dualboot
+    https://github.com/x2es/bt-dualboot
+    sudo apt install python3-venv
+    python3 -m venv ~/.local/share/bt-dualboot-venv
+    ~/.local/share/bt-dualboot-venv/bin/pip install bt-dualboot==1.0.1
+    sudo "$HOME/.local/share/bt-dualboot-venv/bin/bt-dualboot" --help
+
+24.04 한글
+    https://andrewpage.tistory.com/390
+
+v4l-utils
+    v4l2-ctl --list-formats -d /dev/video0, v4l2-ctl -d /dev/video0 -l
+
+ChatGPT Desktop
+    https://learn.chatgpt.com/docs/linux/linux-app
